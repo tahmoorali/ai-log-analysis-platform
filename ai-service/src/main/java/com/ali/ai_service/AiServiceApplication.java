@@ -1,13 +1,13 @@
-package com.ali.logservice;
+package com.ali.ai_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class LogServiceApplication {
+public class AiServiceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(LogServiceApplication.class, args);
+		SpringApplication.run(AiServiceApplication.class, args);
 	}
 
 }

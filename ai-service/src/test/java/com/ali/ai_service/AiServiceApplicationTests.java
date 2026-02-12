@@ -1,10 +1,10 @@
-package com.ali.logservice;
+package com.ali.ai_service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class LogServiceApplicationTests {
+class AiServiceApplicationTests {
 
 	@Test
 	void contextLoads() {
